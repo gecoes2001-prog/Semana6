@@ -1,0 +1,1 @@
+{"tipo":"Iluminación pública","descripcion":"La comunidad reporta que una lámpara está apagada en la calle principal"}

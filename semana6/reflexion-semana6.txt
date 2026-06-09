@@ -1,0 +1,7 @@
+Es importante que las plataformas tecnológicas reciban reportes de forma estructurada porque permite organizar la información de manera eficiente.
+Cuando los datos llegan en un formato estandarizado, el sistema puede procesarlos automáticamente sin necesidad de intervención humana.
+Esto reduce errores y acelera los tiempos de respuesta ante incidencias ciudadanas.
+Además, una estructura clara facilita el análisis de patrones y la generación de estadísticas útiles para la toma de decisiones.
+Los ciudadanos también se benefician porque pueden reportar problemas de forma sencilla y recibir confirmación inmediata.
+La estructura garantiza que no falte información crítica como el tipo de incidencia o su ubicación.
+Finalmente, permite integrar estos reportes con otras bases de datos gubernamentales para una mejor gestión pública.
